@@ -531,6 +531,11 @@
             .urgence-actions > a { width: 100%; }
         }
         @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+
+        .service-content > .service-prix { margin-top: 14px; font-size: 1rem; line-height: 1.4; color: var(--text); }
+        .service-prix strong { font-size: 1.1875rem; font-weight: 700; color: var(--primary); white-space: nowrap; }
+        .service-prix span { display: block; margin-top: 2px; font-size: .9375rem; color: var(--text-light); }
+        .prix-note { margin-top: 24px; max-width: 78ch; font-size: .9688rem; line-height: 1.55; color: var(--text-light); }
     </style>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*\\?*"}}]},"eagerness":"moderate"}]}
@@ -616,7 +621,7 @@
             </svg>
         </button>
         <a href="#services">Services</a>
-        <a href="#processus">Intervention</a>
+        <a href="#assainissement">Assainissement</a><a href="#processus">Intervention</a>
         <a href="urgence-plombier/">Urgence</a>
         <a href="#zones">Zones</a>
         <a href="#realisations">Réalisations</a>
@@ -938,6 +943,7 @@
                     <div class="service-content">
                         <h3><a href="debouchage-canalisation/">Débouchage Canalisation</a></h3>
                         <p>Débouchage rapide de canalisations, éviers, WC et douches bouchés, sans produits agressifs.</p>
+                        <p class="service-prix">À partir de <strong>80 € TTC</strong><span>Débouchage d'un évier ou d'un lavabo</span></p>
                         <ul class="service-features">
                             <li>
                                 Intervention immédiate
@@ -970,6 +976,7 @@
                     <div class="service-content">
                         <h3><a href="recherche-de-fuite/">Recherche de Fuite</a></h3>
                         <p>Détection de fuite d'eau non destructive par caméra thermique ou gaz traceur, rapport détaillé pour votre assurance.</p>
+                        <p class="service-prix">À partir de <strong>150 € TTC</strong><span>Recherche d'une fuite, hors réparation</span></p>
                         <ul class="service-features">
                             <li>
                                 Détection non destructive
@@ -1002,6 +1009,7 @@
                     <div class="service-content">
                         <h3><a href="depannage-chauffe-eau/">Dépannage Chauffe-eau</a></h3>
                         <p>Réparation ou remplacement de chauffe-eau et ballon d'eau chaude en panne, toutes marques.</p>
+                        <p class="service-prix">À partir de <strong>100 € TTC</strong><span>Remplacement d'une résistance simple</span></p>
                         <ul class="service-features">
                             <li>
                                 Toutes marques
@@ -1034,6 +1042,7 @@
                     <div class="service-content">
                         <h3><a href="degat-des-eaux/">Dégât des Eaux</a></h3>
                         <p>Fuite importante ou inondation : intervention immédiate pour stopper le dégât des eaux et sécuriser votre logement.</p>
+                        <p class="service-prix">À partir de <strong>100 € TTC</strong><span>Réparation d'une fuite visible</span></p>
                         <ul class="service-features">
                             <li>
                                 Intervention immédiate
@@ -1066,6 +1075,7 @@
                     <div class="service-content">
                         <h3><a href="plomberie-pour-commerces/">Plomberie Commerciale</a></h3>
                         <p>Solutions de plomberie pour commerces, restaurants et locaux professionnels, intervention prioritaire 7j/7.</p>
+                        <p class="service-prix">À partir de <strong>100 € TTC</strong><span>Dépannage simple dans un local, hors pièces</span></p>
                         <ul class="service-features">
                             <li>
                                 Solutions adaptées
@@ -1098,6 +1108,7 @@
                     <div class="service-content">
                         <h3><a href="installation-sanitaire/">Installation Sanitaire</a></h3>
                         <p>Pose et remplacement de robinetterie, WC, douche et sanitaires, installation aux normes.</p>
+                        <p class="service-prix">À partir de <strong>80 € TTC</strong><span>Remplacement d'un robinet, hors fourniture</span></p>
                         <ul class="service-features">
                             <li>
                                 Produits certifiés
@@ -1117,6 +1128,132 @@
                         </div>
                     </div>
                 </div>
+            </div>
+            <p class="prix-note">Prix de départ, en journée et en semaine. L'horaire, la distance, l'accès et les pièces peuvent le faire monter. Le prix exact vous est annoncé avant le début du travail.</p>
+        </div>
+    </section>
+
+    <!-- ASSAINISSEMENT -->
+    <section class="services-section" id="assainissement">
+        <div class="container">
+            <h2 class="section-title">Assainissement</h2>
+            <p class="section-subtitle">Fosse septique, égout, regard ou conduite enterrée : la même ligne répond, jour et nuit.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <img loading="lazy" src="vidange-fosse.jpg" alt="Vidange d&#39;une fosse septique">
+                        <div class="service-badge">SUR RENDEZ-VOUS</div>
+                    </div>
+                    <div class="service-content">
+                        <h3><a href="vidange-fosse-septique/">Vidange de fosse septique</a></h3>
+                        <p>Fosse vidée et remise en eau, avec le document à garder pour le SPANC.</p>
+                        <p class="service-prix">À partir de <strong>150 € TTC</strong><span>Vidange d'une petite fosse accessible</span></p>
+                        <ul class="service-features">
+                            <li>
+                                Bordereau remis
+                            </li>
+                            <li>
+                                Préfiltre nettoyé
+                            </li>
+                            <li>
+                                Prix annoncé avant
+                            </li>
+                        </ul>
+                        <div class="service-actions">
+                            <a href="tel:0756962746" class="btn-service">
+                                Appeler maintenant
+                            </a>
+                        </div>
+                        <a href="vidange-fosse-septique/" class="lien-detail" aria-label="En savoir plus : Vidange de fosse septique">En savoir plus</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img loading="lazy" src="inspection-camera.jpg" alt="Inspection d&#39;une conduite à la caméra">
+                        <div class="service-badge">DEVIS GRATUIT</div>
+                    </div>
+                    <div class="service-content">
+                        <h3><a href="curage-inspection-camera/">Curage et inspection caméra</a></h3>
+                        <p>Conduite nettoyée à haute pression, puis filmée pour voir ce qui la bouche.</p>
+                        <p class="service-prix">À partir de <strong>150 € TTC</strong><span>Curage ou passage de caméra sur une conduite accessible</span></p>
+                        <ul class="service-features">
+                            <li>
+                                Pression adaptée au tuyau
+                            </li>
+                            <li>
+                                Défauts localisés
+                            </li>
+                            <li>
+                                Vidéo sur demande
+                            </li>
+                        </ul>
+                        <div class="service-actions">
+                            <a href="tel:0756962746" class="btn-service">
+                                Appeler maintenant
+                            </a>
+                        </div>
+                        <a href="curage-inspection-camera/" class="lien-detail" aria-label="En savoir plus : Curage et inspection caméra">En savoir plus</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img loading="lazy" src="refoulement-egout.jpg" alt="Grille d&#39;égout bouchée par des feuilles">
+                        <div class="service-badge">SOS URGENT</div>
+                    </div>
+                    <div class="service-content">
+                        <h3><a href="refoulement-egout/">Refoulement d'égout</a></h3>
+                        <p>Des eaux sales remontent chez vous : pompage et recherche du blocage.</p>
+                        <p class="service-prix">À partir de <strong>150 € TTC</strong><span>Déblocage d'un refoulement simple</span></p>
+                        <ul class="service-features">
+                            <li>
+                                Appel jour et nuit
+                            </li>
+                            <li>
+                                Chez vous ou dans la rue
+                            </li>
+                            <li>
+                                Pose de clapet
+                            </li>
+                        </ul>
+                        <div class="service-actions">
+                            <a href="tel:0756962746" class="btn-service">
+                                Appeler maintenant
+                            </a>
+                        </div>
+                        <a href="refoulement-egout/" class="lien-detail" aria-label="En savoir plus : Refoulement d'égout">En savoir plus</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img loading="lazy" src="raccordement-egout.jpg" alt="Pose de conduites en tranchée">
+                        <div class="service-badge">DEVIS GRATUIT</div>
+                    </div>
+                    <div class="service-content">
+                        <h3><a href="raccordement-tout-a-l-egout/">Raccordement au tout-à-l'égout</a></h3>
+                        <p>Liaison de votre logement au réseau public, avec la bonne pente.</p>
+                        <p class="service-prix">À partir de <strong>2 000 € TTC</strong><span>Raccordement court, sans obstacle</span></p>
+                        <ul class="service-features">
+                            <li>
+                                Aide aux démarches
+                            </li>
+                            <li>
+                                Pluie et eaux usées séparées
+                            </li>
+                            <li>
+                                Contrôle avant remblai
+                            </li>
+                        </ul>
+                        <div class="service-actions">
+                            <a href="tel:0756962746" class="btn-service">
+                                Appeler maintenant
+                            </a>
+                        </div>
+                        <a href="raccordement-tout-a-l-egout/" class="lien-detail" aria-label="En savoir plus : Raccordement au tout-à-l'égout">En savoir plus</a>
+                    </div>
+                </div>
+            </div>
+            <div class="urgence-actions">
+                <a href="assainissement/" class="btn-outline-dark">Tout sur l'assainissement</a>
             </div>
         </div>
     </section>
@@ -1541,6 +1678,7 @@
                     <a href="degat-des-eaux/">Dégât des eaux</a>
                     <a href="plomberie-pour-commerces/">Plomberie pour commerces</a>
                     <a href="installation-sanitaire/">Installation sanitaire</a>
+                    <a href="assainissement/">Assainissement</a>
                 </div>
                 <div class="footer-section">
                     <h4>
